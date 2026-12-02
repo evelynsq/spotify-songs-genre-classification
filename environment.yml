@@ -8,3 +8,5 @@ dependencies:
   - jupyterlab
   - kagglehub
   - pandas
+  - seaborn
+  - statsmodels

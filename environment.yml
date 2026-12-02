@@ -1,0 +1,10 @@
+name: song-genre
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - kagglehub
+  - pandas

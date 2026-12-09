@@ -12,3 +12,5 @@ If the environment already exists, update it after changes to `environment.yml`:
 ```bash
 conda env update -f environment.yml --prune
 ```
+
+Run the `song_classification.ipynb` notebook top to bottom to reproduce our results.
